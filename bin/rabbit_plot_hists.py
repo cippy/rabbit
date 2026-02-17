@@ -1313,7 +1313,8 @@ def make_plots(
             if hists_up is not None:
                 hup = [
                     (
-                        h[{k.replace("Sig", ""): v for k, v in idxs.items()}]
+                        # h[{k.replace("Sig", ""): v for k, v in idxs.items()}]
+                        h[{k: v for k, v in idxs.items()}]
                         if h is not None
                         else None
                     )
